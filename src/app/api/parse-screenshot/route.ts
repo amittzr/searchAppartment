@@ -23,9 +23,9 @@ const ANON_WINDOW_MS = 60 * 60 * 1000;
 // ── Model configuration ────────────────────────────────────────────────────────
 
 // const PRIMARY_MODEL  = "gemini-3.6-flash";   // fast primary model
-const PRIMARY_MODEL  = "gemini-2.5-pro";   // fast primary model
+const PRIMARY_MODEL  = "gemini-3.1-pro-preview";   // fast primary model
 
-const FALLBACK_MODEL = "gemini-2.5-flash";   // fallback if primary unavailable
+const FALLBACK_MODEL = "gemini-3-flash-preview";   // fallback if primary unavailable
 
 // Retry delays in milliseconds: 1s → 2s → 4s (exponential backoff)
 const RETRY_DELAYS_MS = [1000, 2000, 4000];
